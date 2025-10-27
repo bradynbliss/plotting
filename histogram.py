@@ -1,17 +1,9 @@
-import matplotlib.pyplot as plt
-
-def make_hist(counts,b):
-    plt.hist(data, bins = b)
-    plt.title("My histogram")
-    plt.show()
-def make_bar(d):
-    plt.bar(list(d.keys()),d.values())
-    plt.show()
+from plot_functions import * 
 
 
-# data = [4,2,6,7,5,6,8,5,8,6]
-# n_bins = 3
-# make_hist(data,n_bins)
+data = [4,2,6,7,5,6,8,5,8,6]
+n_bins = 3
+make_hist(data,n_bins)
 word = 'phenomenon'
 d = {}
 for letter in word:
